@@ -1,8 +1,5 @@
-![Pokémon GTA 5 cover](assets/cover.svg)
-
 # Pokémon GTA 5
 
-![Pokémon GTA 5 cover JPG](assets/cover.jpg)
 
 ## Status
 
@@ -15,6 +12,8 @@ Los Santos, wanted stars, turf.
 ## About
 
 Pokémon GTA 5 is route stop 7 in Pokemon MuseAi Community by Git-FED. New features into an old base, retro color GBA era, PC/mobile/emulator.
+
+![Pokémon GTA 5 cover](assets/cover.svg)
 
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
@@ -29,3 +28,7 @@ See `WORKFLOW-1.md`. Cover-first README, patch-only, no ROM hosted. Private vuln
 ## License
 
 See `LICENSE`. All rights reserved by Git-FED. Fan project placeholder repository. No ROM included.
+
+## Release
+
+Release asset, when available, is the IPS patch only, never a ROM. No patch in this repository yet: patch pending, no release asset.
